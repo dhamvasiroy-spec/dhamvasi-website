@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhamvasi - Premium Spiritual and Musical Items</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .hero { background: url('https://source.unsplash.com/featured/?spiritual') no-repeat center center; background-size: cover; height: 400px; color: white; display: flex; align-items: center; justify-content: center; text-align: center; }
+        .product-card { margin: 20px; }
+        footer { background: #f8f9fa; padding: 20px; text-align: center; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">Dhamvasi</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div>
+            <h1>Welcome to Dhamvasi</h1>
+            <p>Premium Mridangam, Tulsi Mala, Statue Deities, and Harmonium for your spiritual and musical needs.</p>
+            <a href="#products" class="btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="products" class="container my-5">
+        <h2 class="text-center mb-4">Our Products</h2>
+        <div class="row">
+            <div class="col-md-3 product-card">
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/?drum" class="card-img-top" alt="Premium Mridangam">
+                    <div class="card-body">
+                        <h5 class="card-title">Premium Mridangam</h5>
+                        <p class="card-text">High-quality traditional Indian drum, perfect for performances.</p>
+                        <p class="text-success">$150</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 product-card">
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/?beads" class="card-img-top" alt="Tulsi Mala">
+                    <div class="card-body">
+                        <h5 class="card-title">Tulsi Mala</h5>
+                        <p class="card-text">Sacred beads for meditation and spiritual practices.</p>
+                        <p class="text-success">$25</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 product-card">
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/?statue" class="card-img-top" alt="Statue Deities">
+                    <div class="card-body">
+                        <h5 class="card-title">Statue Deities</h5>
+                        <p class="card-text">Beautiful handcrafted statues of Hindu deities.</p>
+                        <p class="text-success">$75</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 product-card">
+                <div class="card">
+                    <img src="https://source.unsplash.com/featured/?instrument" class="card-img-top" alt="Harmonium">
+                    <div class="card-body">
+                        <h5 class="card-title">Harmonium</h5>
+                        <p class="card-text">Portable musical instrument for devotional music.</p>
+                        <p class="text-success">$200</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container my-5">
+        <h2 class="text-center mb-4">About Dhamvasi</h2>
+        <p>Dhamvasi is dedicated to providing authentic, high-quality spiritual and musical items. Our products are sourced from traditional artisans and designed for devotion, performance, and daily use. Founded with a passion for Indian culture, we ensure every item meets the highest standards.</p>
+    </section>
+
+    <section id="contact" class="container my-5">
+        <h2 class="text-center mb-4">Contact Us</h2>
+        <form>
+            <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Dhamvasi. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Simple cart simulation (alert on add)
+        document.querySelectorAll('.btn-primary').forEach(btn => {
+            if (btn.textContent === 'Add to Cart') {
+                btn.addEventListener('click', () => alert('Added to cart! (This is a demo)'));
+            }
+        });
+    </script>
+</body>
+</html>
